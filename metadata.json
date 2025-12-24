@@ -1,0 +1,10 @@
+
+{
+  "name": "سوق الشام - Souq Al-Sham",
+  "description": "أكبر منصة تجارة إلكترونية عربية شاملة تجمع بين التراث والذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

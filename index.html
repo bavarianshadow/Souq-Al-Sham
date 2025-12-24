@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="سوق الشام - بوابة التجارة العربية الإلكترونية للحرف والجملة والتراث." />
+    <meta name="theme-color" content="#3F5D50" />
+    
+    <!-- PWA & Apple Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="سوق الشام">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <title>سوق الشام | أصالة التراث العربي</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/C5RzM8GL/Gemini-Generated-Image-w4k0ntw4k0ntw4k0.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            screens: { 'xs': '480px' },
+            colors: {
+              shami: {
+                olive: '#3F5D50',
+                gold: '#C9A24D',
+                burgundy: '#7A1F2B',
+                brown: '#3B2F2F',
+                beige: '#F5EFE6',
+                accent: '#C5A059'
+              }
+            },
+            fontFamily: {
+              cairo: ['Cairo', 'sans-serif'],
+              amiri: ['Amiri', 'serif']
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out',
+              'zoom-in': 'zoomIn 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+              'shimmer': 'shimmer 2s infinite linear',
+            },
+            keyframes: {
+              fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+              zoomIn: { '0%': { transform: 'scale(0.95)', opacity: '0' }, '100%': { transform: 'scale(1)', opacity: '1' } },
+              shimmer: { '0%': { backgroundPosition: '-1000px 0' }, '100%': { backgroundPosition: '1000px 0' } }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --max-content-width: 1440px;
+        --shami-olive: #3F5D50;
+        --shami-gold: #C9A24D;
+      }
+
+      * {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        scrollbar-width: thin;
+        scrollbar-color: var(--shami-gold) transparent;
+      }
+      
+      *::-webkit-scrollbar { width: 6px; }
+      *::-webkit-scrollbar-track { background: transparent; }
+      *::-webkit-scrollbar-thumb { background: var(--shami-gold); border-radius: 10px; }
+
+      body {
+        font-family: 'Cairo', sans-serif;
+        background-color: #F8F9FA;
+        color: #3B2F2F;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        width: 100%;
+        position: relative;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* شاشة الترحيب الفورية */
+      #initial-loader {
+        position: fixed;
+        inset: 0;
+        background: #3F5D50;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        transition: opacity 0.5s ease-out, visibility 0.5s;
+      }
+      #initial-loader.hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .loader-logo {
+        font-family: 'Amiri', serif;
+        font-size: 3rem;
+        color: #C9A24D;
+        font-weight: 900;
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.6; transform: scale(0.95); }
+        50% { opacity: 1; transform: scale(1); }
+      }
+
+      .main-container {
+        max-width: var(--max-content-width);
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        width: 100%;
+      }
+
+      @media (max-width: 768px) {
+        .main-container {
+          padding-left: 1rem;
+          padding-right: 1rem;
+        }
+      }
+
+      .oriental-pattern { background-image: url("https://www.transparenttextures.com/patterns/arabesque.png"); }
+
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+      .pt-safe { padding-top: env(safe-area-inset-top); }
+
+      .transition-all { transition-property: all; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); transition-duration: 300ms; }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.3",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react-dom": "https://esm.sh/react-dom@^19.2.3",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+        "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="initial-loader">
+       <div class="loader-logo">سوق الشام</div>
+       <div style="margin-top: 20px; width: 40px; height: 40px; border: 3px solid rgba(201,162,77,0.2); border-top-color: #C9A24D; border-radius: 50%; animation: spin 1s linear infinite;"></div>
+    </div>
+    <style>@keyframes spin { to { transform: rotate(360deg); } }</style>
+
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+    <script>
+      // إخفاء المحمل عند بدء تشغيل تطبيق React
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          const loader = document.getElementById('initial-loader');
+          if (loader) loader.classList.add('hidden');
+        }, 500);
+      });
+    </script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

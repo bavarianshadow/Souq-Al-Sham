@@ -1,0 +1,37 @@
+
+{
+  "name": "سوق الشام - التطبيق الرسمي",
+  "short_name": "سوق الشام",
+  "description": "أكبر منصة تجارة إلكترونية تراثية عربية شاملة.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#F5EFE6",
+  "theme_color": "#3F5D50",
+  "orientation": "portrait",
+  "categories": ["shopping", "business"],
+  "icons": [
+    {
+      "src": "https://i.ibb.co/C5RzM8GL/Gemini-Generated-Image-w4k0ntw4k0ntw4k0.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/C5RzM8GL/Gemini-Generated-Image-w4k0ntw4k0ntw4k0.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "عروض اليوم",
+      "url": "index.html#/deals",
+      "icons": [{ "src": "https://i.ibb.co/C5RzM8GL/Gemini-Generated-Image-w4k0ntw4k0ntw4k0.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "سلة المشتريات",
+      "url": "index.html#/checkout",
+      "icons": [{ "src": "https://i.ibb.co/C5RzM8GL/Gemini-Generated-Image-w4k0ntw4k0ntw4k0.png", "sizes": "192x192" }]
+    }
+  ]
+}
